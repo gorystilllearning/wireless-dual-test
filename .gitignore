@@ -1,0 +1,5 @@
+__pycache__/
+*.csv
+WirelessLab.app/
+wifi_rssi
+.DS_Store
